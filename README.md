@@ -12,7 +12,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/ariv-choudhary-14b826437/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/ariv-choudhary/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://tryhackme.com/p/arivchoudhary16112007"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a>
 <a href="https://user-cariv.github.io/Donut-Studio/"><img src="https://img.shields.io/badge/🍩_Donut_Studio-000000?style=for-the-badge&logoColor=white" alt="Donut Studio" /></a>
 
@@ -106,7 +106,7 @@ Thoughtful by default. Less noise. More flow.*
 
 ## 📜 Certificates
 
-### Google Cybersecurity — Google, via Coursera
+### Google Cybersecurity Professional Certificate — Google, via Coursera
 
 | Course | Completed | Verify |
 | --- | --- | --- |
@@ -152,7 +152,7 @@ Thoughtful by default. Less noise. More flow.*
 
 ## 📫 Connect with me
 
-<a href="https://www.linkedin.com/in/ariv-choudhary-14b826437/"><img src="https://img.shields.io/badge/LinkedIn-Ariv_Choudhary-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/ariv-choudhary/"><img src="https://img.shields.io/badge/LinkedIn-Ariv_Choudhary-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://tryhackme.com/p/arivchoudhary16112007"><img src="https://img.shields.io/badge/TryHackMe-arivchoudhary16112007-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a>
 <a href="https://user-cariv.github.io/Donut-Studio/"><img src="https://img.shields.io/badge/🍩_Donut_Studio-FF8A3D?style=for-the-badge&logoColor=white" alt="Donut Studio" /></a>
 
