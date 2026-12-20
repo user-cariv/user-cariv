@@ -7,7 +7,7 @@
 ### Builder by day. Defender in training.
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=SF+Pro+Display&weight=600&size=23&duration=2600&pause=900&color=FF8A3D&center=true&vCenter=true&width=760&lines=BCA+%C2%B7+Cybersecurity+minor+%C2%B7+Somaiya+Vidyavihar+University;Aspiring+SOC+%2F+blue+team+security+analyst;Preparing+for+CompTIA+Security%2B;Creator+of+Donut+Studio+%E2%80%94+small+apps.+Big+relief." alt="BCA, Cybersecurity minor, aspiring SOC analyst, creator of Donut Studio" />
+  <img src="https://readme-typing-svg.demolab.com?font=SF+Pro+Display&weight=600&size=23&duration=2600&pause=900&color=FF8A3D&center=true&vCenter=true&width=760&lines=BCA+(Hons)+%C2%B7+Minor+in+Cyber+Security+%C2%B7+Somaiya+Vidyavihar+University;Aspiring+SOC+%2F+blue+team+security+analyst;Preparing+for+CompTIA+Security%2B;Creator+of+Donut+Studio+%E2%80%94+small+apps.+Big+relief." alt="BCA (Hons) with a minor in Cyber Security, aspiring SOC analyst, creator of Donut Studio" />
 </a>
 
 <br/>
@@ -22,7 +22,7 @@
 
 ## 👋 About me
 
-BCA student at **Somaiya Vidyavihar University** with a minor in **Cybersecurity**.
+**BCA (Hons)** student at **Somaiya Vidyavihar University** with a minor in **Cyber Security**.
 I'm building hands-on skills for a career in **SOC / blue team and security analysis** — and building real software along the way.
 
 - 🔭 Preparing for **CompTIA Security+**
