@@ -104,9 +104,27 @@ Thoughtful by default. Less noise. More flow.*
 
 ---
 
-## 📜 Certificates & learning
+## 📜 Certificates
 
-- ✅ **Google Cybersecurity Certificate** — Coursera
+### Google Cybersecurity — Google, via Coursera
+
+| Course | Completed | Verify |
+| --- | --- | --- |
+| Foundations of Cybersecurity | Oct 2026 | [Verify](https://coursera.org/verify/PZIN9Q7DTH17) |
+| Play It Safe: Manage Security Risks | Oct 2026 | [Verify](https://coursera.org/verify/Q3KNO59ZA9ZU) |
+| Connect and Protect: Networks and Network Security | Oct 2026 | [Verify](https://coursera.org/verify/N64Y90BQ0UQS) |
+| Tools of the Trade: Linux and SQL | Oct 2026 | [Verify](https://coursera.org/verify/CLFDSFZSMVEL) |
+| Assets, Threats, and Vulnerabilities | Oct 2026 | [Verify](https://coursera.org/verify/NFWP6RE85YMO) |
+| Sound the Alarm: Detection and Response | Oct 2026 | [Verify](https://coursera.org/verify/7FK7OFRRKGOO) |
+| Automate Cybersecurity Tasks with Python | Oct 2026 | [Verify](https://coursera.org/verify/ZQX35MHIZ3EM) |
+
+### Generative AI
+
+- ✅ **Competency in Generative AI** — MyCaptain, Sep 2026
+  <br/><sub>AI tools for automation · Natural language processing (NLP) · AI in project management · Enhancing productivity with AI</sub>
+
+### Currently learning
+
 - 🔄 **CompTIA Security+ (SY0-701) Certification Training with Labs** — KodeKloud, *in progress*
 - 📚 **Python for Everybody Specialization** — University of Michigan, *planned*
 - 📚 **IBM Ethical Hacking / Wireshark / Incident Response** — *planned*
